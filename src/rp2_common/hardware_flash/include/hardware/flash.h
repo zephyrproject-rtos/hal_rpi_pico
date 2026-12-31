@@ -61,6 +61,15 @@
 extern "C" {
 #endif
 
+/*! \brief Copy the XIP setup routine to RAM before enabling memory protection.
+ *  \ingroup hardware_flash
+ *
+ * On RP2350, boot2 is the XIP setup routine stored in BOOTRAM.
+ * Subsequent flash operations reuse the copy without writing to it.
+ * This function does nothing when PICO_NO_FLASH is set.
+ */
+void flash_copy_boot2_to_ram(void);
+
 /*! \brief  Initialise QSPI interface and external QSPI devices for execute-in-place
  *  \ingroup hardware_flash
  *
