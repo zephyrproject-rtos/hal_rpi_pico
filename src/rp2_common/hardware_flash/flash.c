@@ -79,6 +79,10 @@ static void __no_inline_not_in_flash_func(flash_enable_xip_via_boot2)(void) {
 
 #endif
 
+void flash_copy_boot2_to_ram(void) {
+    flash_init_boot2_copyout();
+}
+
 //-----------------------------------------------------------------------------
 // State save/restore
 

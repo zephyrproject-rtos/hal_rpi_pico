@@ -3,6 +3,9 @@
 Need to take care to not break these changes when updating pico-sdk.
 
 ## Patch List:
+  - [#13] hardware_flash: Add a function to copy boot2 to RAM
+    - src/rp2_common/hardware_flash/flash.c
+    - src/rp2_common/hardware_flash/include/hardware/flash.h
   - [#12] pico-sdk: lib/cyw43-driver updated to version 2.0.0
     - lib/cyw43-driver
     - MODULE.bazel
